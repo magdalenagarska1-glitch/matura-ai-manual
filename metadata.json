@@ -1,0 +1,7 @@
+{
+  "name": "MaturaAI Master",
+  "description": "Profesjonalny symulator matury ustnej z języka angielskiego z generatorem obrazów 3D i egzaminatorem AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
